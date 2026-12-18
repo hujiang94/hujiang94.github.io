@@ -13,7 +13,7 @@
    - C. Ren, L. Zheng, Y. Jiang, X. Chen, S. Xia, Z. Guo, L. Guo, Z. Zhang, *J. Hu$^\dagger$*, Z. Wen, ReasModel: An Asynchronous Multi-Agent System for End-to-End Mathematical Modeling, 2026. \[[https://arxiv.org/abs/2611.35569 arxiv]\]
    - Z. Tian, *J. Hu*, Z. Yao, B. Li, A Euclidean Quasi-Newton Method for Matrix-Manifold Optimization via Almost-Global Coordinates, 2026. \[[https://arxiv.org/abs/2611.24101 arxiv]\]
    - J. Xu, *J. Hu$^\dagger$*, A counterexample to a three-step convergence bound for BFGS with exact line search, 2026. \[[https://arxiv.org/abs/2611.02719 arxiv]\]
-   - J. Wu, Z. Deng, *J. Hu*, W. Su, Z. Wen, Riemannian EXTRA: Communication-efficient decentralized optimization over compact submanifolds with data heterogeneity, 2025. \[[https://arxiv.org/abs/2505.15537 arxiv]\]
+   - J. Wu, Z. Deng, *J. Hu*, W. Su, Z. Wen, RIEMANNIAN EXTRAS: EXTENDING EXTRA TO DECENTRALIZED MANIFOLD OPTIMIZATION BY INCORPORATING NORMAL CORRECTION FOR PROVABLE CONVERGENCE, 2025. \[[https://arxiv.org/abs/2505.15537 arxiv]\]
 == Selected Journal papers ([https://scholar.google.com/citations?hl=en&user=WIlpQFwAAAAJ Full list at Google Scholar]):
    - *J. Hu*, K. Deng, Improving the communication in decentralized manifold optimization through single-step consensus and compression. *Mathematics of Operations Research*, accepted. \[[https://arxiv.org/abs/2407.08904 arxiv]\]
    - Z. Deng, *J. Hu$^\dagger$*, K. Deng, Z. Wen, An efficient primal dual semismooth Newton method for semidefinite programming. *Mathematics of Operations Research*, accepted September 2026. \[[https://arxiv.org/abs/2504.14333 arxiv]\]
